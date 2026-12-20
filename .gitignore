@@ -1,0 +1,14 @@
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build output
+**/out/
+**/target/
+*.class
+
+# System
+.DS_Store
+Thumbs.db
